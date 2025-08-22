@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nithish Kumar | Portfolio</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #0d1b2a;
+      color: #fff;
+      text-align: center;
+      padding: 25px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-size: 1.1rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #e0aaff;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2rem;
+      color: #0d1b2a;
+      position: relative;
+    }
+
+    section h2::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 3px;
+      background: #e0aaff;
+      margin: 10px auto 0;
+      border-radius: 5px;
+    }
+
+    .about {
+      text-align: center;
+    }
+
+    .about img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #0d1b2a;
+      margin-bottom: 20px;
+    }
+
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .projects .card h3 {
+      margin-bottom: 10px;
+      color: #0d1b2a;
+    }
+
+    .projects .card a {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      color: #fff;
+      background: #0d1b2a;
+      padding: 8px 15px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      transition: background 0.3s;
+    }
+
+    .projects .card a:hover {
+      background: #3a506b;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact a {
+      color: #0d1b2a;
+      text-decoration: none;
+      margin: 0 10px;
+      font-size: 1.1rem;
+      transition: color 0.3s;
+    }
+
+    .contact a:hover {
+      color: #e0aaff;
+    }
+
+    footer {
+      background: #0d1b2a;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Nithish Kumar</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <img src="nithish.jpg" alt="Nithish Kumar Profile">
+    <p>Hello! I'm <strong>Nithish Kumar</strong>, a passionate developer who loves creating modern, responsive, and user-friendly websites. I enjoy solving problems with technology and continuously learning new tools to improve my craft.</p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card">HTML & CSS</div>
+      <div class="card">JavaScript</div>
+      <div class="card">React</div>
+      <div class="card">Node.js</div>
+      <div class="card">Python</div>
+      <div class="card">SQL</div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>A modern responsive portfolio site built using HTML & CSS.</p>
+        <a href="#">View Project</a>
+      </div>
+      <div class="card">
+        <h3>To-Do App</h3>
+        <p>A simple task manager application with local storage support.</p>
+        <a href="#">View Project</a>
+      </div>
+      <div class="card">
+        <h3>Blog Platform</h3>
+        <p>A blog platform where users can post and share articles.</p>
+        <a href="#">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:nithishkumar457604@gmail.com.com">nithishkumar457604@gmail.com</a></p>
+    <p>Follow me:
+      <a href="https://www.instagram.com/mr_innocent_nithish_139?igsh=aTR5YXBpZWVmbmk=" target="_blank">Instagram</a> |
+      <a href="https://linkedin.com/in/nithishkumar" target="_blank">LinkedIn</a> |
+      <a href="https://github.com/nithishkumar" target="_blank">GitHub</a>
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Nithish Kumar. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
